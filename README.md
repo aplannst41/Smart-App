@@ -232,9 +232,9 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## 👥 Tim Pengembang
 
-- **Developer**: [Nama Anda]
-- **Email**: [email@example.com]
-- **GitHub**: [@username](https://github.com/username)
+- **Developer**: [aplannst41]
+- **Email**: [aplannst41@gmail.com]
+- **GitHub**: [@aplannst41](https://github.com/aplannst41)
 
 ## 🙏 Acknowledgments
 
